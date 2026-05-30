@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>THE BARBER</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="estilos.css" rel="stylesheet" type="text/css"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>💈 THE BARBER</h2>
+</div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#servicios">Servicios</a>
+<a href="#barberos">Barberos</a>
+<a href="#horarios">Horarios</a>
+<a href="#imagenes">Imágenes</a>
+<a href="#videos">Videos</a>
+<a href="#reservas">Reservas</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</header>
+
+<section id="inicio">
+
+<div class="overlay">
+
+<h1>LA MEJOR BARBERÍA DE PUENTE PIEDRA</h1>
+
+<p>
+Estilo, elegancia y cortes premium
+</p>
+
+<a href="#reservas" class="btn">
+Reservar Ahora
+</a>
+
+</div>
+
+</section>
+
+<section id="nosotros">
+
+<h2>Sobre Nosotros</h2>
+
+<div class="nosotros-container">
+
+<div class="nosotros-texto">
+
+<p>
+THE BARBER es una barbería moderna especializada en fades,
+cortes urbanos y perfilado profesional de barba.
+Brindamos estilo, comodidad y atención premium.
+</p>
+
+<div class="cards-info">
+
+<div class="info-card">
+<h3>Misión</h3>
+<p>
+Brindar cortes modernos y atención de calidad.
+</p>
+</div>
+
+<div class="info-card">
+<h3>Visión</h3>
+<p>
+Ser la barbería líder de Puente Piedra.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="nosotros-img">
+
+<img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="servicios">
+
+<h2>Nuestros Servicios</h2>
+
+<table class="tabla-pro">
+
+<thead>
+
+<tr>
+<th>Servicio</th>
+<th>Descripción</th>
+<th>Duración</th>
+<th>Precio</th>
+<th>Reservar</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Corte Clásico</td>
+<td>Elegancia tradicional</td>
+<td>30 min</td>
+<td>S/15</td>
+<td><button onclick="reservar('Corte Clásico')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Fade Moderno</td>
+<td>Degradado profesional</td>
+<td>40 min</td>
+<td>S/20</td>
+<td><button onclick="reservar('Fade Moderno')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Barba Premium</td>
+<td>Perfilado profesional</td>
+<td>20 min</td>
+<td>S/10</td>
+<td><button onclick="reservar('Barba Premium')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Corte + Barba</td>
+<td>Servicio completo</td>
+<td>60 min</td>
+<td>S/25</td>
+<td><button onclick="reservar('Corte + Barba')">Reservar</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section id="barberos">
+
+<h2>Nuestros Barberos</h2>
+
+<div class="barberos-grid">
+
+<div class="barbero-card">
+
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop">
+
+<h3>Richard</h3>
+
+<p>Especialista en Fade</p>
+
+</div>
+
+<div class="barbero-card">
+
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200&auto=format&fit=crop">
+
+<h3>Jordan</h3>
+
+<p>Cortes clásicos</p>
+
+</div>
+
+<div class="barbero-card">
+
+<img src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?q=80&w=1200&auto=format&fit=crop">
+
+<h3>Alex</h3>
+
+<p>Taper y freestyle</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="horarios">
+
+<h2>Horarios</h2>
+
+<table class="tabla-pro">
+
+<thead>
+
+<tr>
+<th>Día</th>
+<th>Horario</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Lunes - Viernes</td>
+<td>9am - 9pm</td>
+</tr>
+
+<tr>
+<td>Sábado</td>
+<td>10am - 10pm</td>
+</tr>
+
+<tr>
+<td>Domingo</td>
+<td>Cerrado</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section id="imagenes">
+
+<h2>Galería de Imágenes</h2>
+
+<div class="galeria-grid">
+
+<img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<section id="videos">
+
+<h2>Videos</h2>
+
+<div class="videos">
+
+<iframe
+src="https://www.youtube.com/embed/89ATGbud5nE"
+allowfullscreen>
+</iframe>
+
+<iframe
+src="https://www.youtube.com/embed/VMcX_HHlZio"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<section id="reservas">
+
+<h2>Reserva tu cita</h2>
+
+<div class="form-card">
+
+<form id="formReserva">
+
+<input type="text" id="nombre" placeholder="Nombre completo" required>
+
+<input type="tel" id="telefono" placeholder="Teléfono" required>
+
+<select id="servicio">
+
+<option>Corte Clásico</option>
+<option>Fade Moderno</option>
+<option>Barba Premium</option>
+<option>Corte + Barba</option>
+
+</select>
+
+<input type="date" id="fecha" required>
+
+<input type="time" id="hora" required>
+
+<button>Reservar</button>
+
+</form>
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<div class="contacto-container">
+
+<div class="contacto-info">
+
+<p>📍 Puente Piedra - Lima</p>
+
+<p>📞 981340253</p>
+
+<p>🕒 Lunes a sábado 9am - 9pm</p>
+
+<a href="https://maps.app.goo.gl/uxHprj3u9WZZF87u6"
+target="_blank"
+class="btn">
+
+📍 Ver ubicación
+
+</a>
+
+</div>
+
+<div class="mapa">
+
+<iframe
+src="https://maps.google.com/maps?q=Puente%20Piedra&t=&z=13&ie=UTF8&iwloc=&output=embed"
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>💈 THE BARBER</h2>
+
+<p>© 2026 THE BARBER</p>
+
+</footer>
+
+<a href="https://wa.me/51981340253"
+class="whatsapp">
+
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+
+</a>
+
+<script src="main.js"></script>
+
+</body>
+</html>
